@@ -4,7 +4,7 @@ Aquí se publican las versiones de prueba (beta) de reCopilo. Se conectan al ent
 
 **[Descargar la última versión](https://github.com/akui-solutions/recopilo-releases-beta/releases/latest)**
 
-- **Windows:** `reCopilo-Setup-<versión>.exe`
+- **Windows:** el instalador `.exe`
 - **macOS:** `.dmg`
 - **Linux:** `.AppImage` (se actualiza sola) o `.deb`
 
